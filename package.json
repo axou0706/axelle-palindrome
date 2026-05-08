@@ -1,0 +1,25 @@
+{
+  "name": "axelle-palindrome",
+  "version": "0.1.0",
+  "description": "palindrome detector",
+  "keywords": [
+    "palindrome",
+    "uniab",
+    "javascript"
+  ],
+  "homepage": "https://github.com/axou0706/axelle-palindrome#readme",
+  "bugs": {
+    "url": "https://github.com/axou0706/axelle-palindrome/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axou0706/axelle-palindrome.git"
+  },
+  "license": "ISC",
+  "author": "axelle",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha"
+  }
+}
